@@ -16,8 +16,10 @@ npm install -g @vscode/vsce
 
 You can use vsce to easily [package](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#packaging-extensions) and [publish](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publishing-extensions) your extensions:
 
-`$ cd myExtension`
-`$ vsce package`
-`# myExtension.vsix generated`
-`$ vsce publish`
-`# <publisher id>.myExtension published to VS Code Marketplace`
+`
+$ cd myExtension
+$ vsce package
+# myExtension.vsix generated
+$ vsce publish
+# <publisher id>.myExtension published to VS Code Marketplace
+`
