@@ -11,4 +11,8 @@ const object1 = {
 for (const [key, value] of Object.entries(object1)) {
   console.log(`${key}: ${value}`);
 }
+
+for(const [k, v] of mapFieldsFound){
+  console.log(k+':'+v);
+}
 ```
