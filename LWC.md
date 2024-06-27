@@ -1,6 +1,6 @@
 # **LWC**
 
-Accessing map returned by Apex method:
+## Accessing map returned by Apex method:
 
 ```
 const object1 = {
@@ -16,3 +16,7 @@ for(const [k, v] of mapFieldsFound){
   console.log(k+':'+v);
 }
 ```
+
+## Datatable
+* Cannot apply custom styling to using cell attributes; but can use SLDS classes
+* For applying custom CSS classes: load CSS file using static resources and then use cell attributes
