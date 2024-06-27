@@ -20,6 +20,7 @@ for(const [k, v] of mapFieldsFound){
 ## Datatable
 * Cannot apply custom styling to using cell attributes; but can use SLDS classes
 * For applying custom CSS classes: load CSS file using static resources and then use cell attributes
+* other option is to make use of custom type (need to define new component which extends lightning-datatable)
 
 ## LWC:ref
 * used for giving unique identifier to the elments
