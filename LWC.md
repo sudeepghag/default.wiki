@@ -29,3 +29,4 @@ for(const [k, v] of mapFieldsFound){
     <h1>title:</h1>
 </div>
 ```
+* Works only when lightning security is enabled
