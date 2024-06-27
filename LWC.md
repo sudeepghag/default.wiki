@@ -20,3 +20,12 @@ for(const [k, v] of mapFieldsFound){
 ## Datatable
 * Cannot apply custom styling to using cell attributes; but can use SLDS classes
 * For applying custom CSS classes: load CSS file using static resources and then use cell attributes
+
+## LWC:ref
+* used for giving unique identifier to the elments
+* those elements can be accessed by this.refs.myElement
+```
+<div lwc:ref="myElement">
+    <h1>title:</h1>
+</div>
+```
